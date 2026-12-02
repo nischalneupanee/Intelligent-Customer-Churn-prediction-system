@@ -517,7 +517,7 @@ def main() -> None:
         st.write(f"**Selected Model:** {metadata['selected_model']}")
         st.write(f"**Dataset Rows:** {validation['num_rows']:,}")
         st.write(f"**Threshold:** {metadata['classification_threshold']:.2f}")
-        st.caption("Project 02/15 — Machine Learning Portfolio")
+        st.caption("Supervised Binary Classification")
 
     if section == "A. Business Dashboard":
         render_business_dashboard(df, validation)

@@ -1,12 +1,11 @@
 # Intelligent Customer Churn Prediction System
 
-**Project 02/15 — Machine Learning Portfolio**  
 *Classical Machine Learning · Supervised Binary Classification · Scikit-Learn · Streamlit*
 
 ---
 
 ## 1. Project Overview
-The **Intelligent Customer Churn Prediction System** is an end-to-end supervised binary classification system that predicts whether a telecommunications customer is likely to churn (`Churn = Yes`) or remain retained (`Churn = No`). Building on Project 01 (*House Price Prediction*, a regression system using Linear Regression), this project demonstrates the transition from continuous regression to imbalanced binary classification, leak-free preprocessing pipelines, cross-validation model selection, and interactive business intelligence.
+The **Intelligent Customer Churn Prediction System** is an end-to-end supervised binary classification system that predicts whether a telecommunications customer is likely to churn (`Churn = Yes`) or remain retained (`Churn = No`). It demonstrates imbalanced binary classification, leak-free preprocessing pipelines, cross-validation model selection, model interpretability, and interactive business intelligence.
 
 ## 2. Problem Statement
 Customer acquisition in subscription-based telecommunications is significantly more expensive than customer retention. Identifying at-risk customers *before* they cancel enables retention teams to intervene with targeted support or contract incentives.
